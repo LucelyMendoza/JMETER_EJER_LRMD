@@ -83,7 +83,7 @@ La prueba se ejecutó el 30/11/2026 entre las 21:54 y las 21:59 (5 minutos) con 
 
 *Figura 1. Información de la prueba, APDEX (0.960) y resumen de peticiones (100 % PASS).*
 
-![Figura 2. Tabla Statistics del reporte HTML](imagenes/Apache%JMeter%Dashboard1.png)
+![Figura 2. Tabla Statistics del reporte HTML](imagenes/Apache%20JMeter%20Dashboard1.png)
 
 *Figura 2. Tabla Statistics: 62 muestras, 0 % de error, percentil 90 de 451.60 ms y 0.21 transacciones por segundo.*
 
@@ -112,7 +112,7 @@ Evidencias: `resultados/prueba_humo.csv`, `resultados/reporte_html/index.html` y
 
 El percentil 90 fue de 451.60 ms frente al máximo de 400 ms, por lo que el criterio no se cumple. Sin embargo, la distribución muestra que la mayoría de las peticiones fue rápida: 57 de 62 (91.9 %) respondieron en 500 ms o menos y la mediana fue de 296.50 ms. El percentil sube bruscamente alrededor del 92 % porque 5 peticiones tardaron más de 1.2 s.
 
-![Figura 3. Response Time Percentiles](imagenes/Apache%JMeter%Dashboard.png)
+![Figura 3. Response Time Percentiles](imagenes/Apache%20JMeter%20Dashboard.png)
 
 ### 4.2 TPS
 
