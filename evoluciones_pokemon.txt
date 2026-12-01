@@ -1,0 +1,62 @@
+ID: 1 | Pokemon: bulbasaur | Evoluciones: ivysaur, venusaur
+ID: 2 | Pokemon: charmander | Evoluciones: charmeleon, charizard
+ID: 4 | Pokemon: caterpie | Evoluciones: metapod, butterfree
+ID: 6 | Pokemon: pidgey | Evoluciones: pidgeotto, pidgeot
+ID: 5 | Pokemon: weedle | Evoluciones: kakuna, beedrill
+ID: 7 | Pokemon: rattata | Evoluciones: raticate
+ID: 9 | Pokemon: ekans | Evoluciones: arbok
+ID: 3 | Pokemon: squirtle | Evoluciones: wartortle, blastoise
+ID: 11 | Pokemon: sandshrew | Evoluciones: sandslash
+ID: 8 | Pokemon: spearow | Evoluciones: fearow
+ID: 13 | Pokemon: nidoran-m | Evoluciones: nidorino, nidoking
+ID: 14 | Pokemon: cleffa | Evoluciones: clefairy, clefable
+ID: 15 | Pokemon: vulpix | Evoluciones: ninetales
+ID: 10 | Pokemon: pichu | Evoluciones: pikachu, raichu
+ID: 16 | Pokemon: igglybuff | Evoluciones: jigglypuff, wigglytuff
+ID: 18 | Pokemon: oddish | Evoluciones: gloom, vileplume, bellossom
+ID: 12 | Pokemon: nidoran-f | Evoluciones: nidorina, nidoqueen
+ID: 20 | Pokemon: venonat | Evoluciones: venomoth
+ID: 17 | Pokemon: zubat | Evoluciones: golbat, crobat
+ID: 22 | Pokemon: meowth | Evoluciones: persian, perrserker
+ID: 19 | Pokemon: paras | Evoluciones: parasect
+ID: 24 | Pokemon: mankey | Evoluciones: primeape, annihilape
+ID: 21 | Pokemon: diglett | Evoluciones: dugtrio
+ID: 1 | Pokemon: bulbasaur | Evoluciones: ivysaur, venusaur
+ID: 23 | Pokemon: psyduck | Evoluciones: golduck
+ID: 3 | Pokemon: squirtle | Evoluciones: wartortle, blastoise
+ID: 67 | Pokemon: eevee | Evoluciones: vaporeon, jolteon, flareon, espeon, umbreon, leafeon, glaceon, sylveon
+ID: 5 | Pokemon: weedle | Evoluciones: kakuna, beedrill
+ID: 2 | Pokemon: charmander | Evoluciones: charmeleon, charizard
+ID: 7 | Pokemon: rattata | Evoluciones: raticate
+ID: 4 | Pokemon: caterpie | Evoluciones: metapod, butterfree
+ID: 9 | Pokemon: ekans | Evoluciones: arbok
+ID: 6 | Pokemon: pidgey | Evoluciones: pidgeotto, pidgeot
+ID: 11 | Pokemon: sandshrew | Evoluciones: sandslash
+ID: 8 | Pokemon: spearow | Evoluciones: fearow
+ID: 13 | Pokemon: nidoran-m | Evoluciones: nidorino, nidoking
+ID: 10 | Pokemon: pichu | Evoluciones: pikachu, raichu
+ID: 15 | Pokemon: vulpix | Evoluciones: ninetales
+ID: 12 | Pokemon: nidoran-f | Evoluciones: nidorina, nidoqueen
+ID: 17 | Pokemon: zubat | Evoluciones: golbat, crobat
+ID: 14 | Pokemon: cleffa | Evoluciones: clefairy, clefable
+ID: 19 | Pokemon: paras | Evoluciones: parasect
+ID: 16 | Pokemon: igglybuff | Evoluciones: jigglypuff, wigglytuff
+ID: 21 | Pokemon: diglett | Evoluciones: dugtrio
+ID: 18 | Pokemon: oddish | Evoluciones: gloom, vileplume, bellossom
+ID: 23 | Pokemon: psyduck | Evoluciones: golduck
+ID: 20 | Pokemon: venonat | Evoluciones: venomoth
+ID: 67 | Pokemon: eevee | Evoluciones: vaporeon, jolteon, flareon, espeon, umbreon, leafeon, glaceon, sylveon
+ID: 22 | Pokemon: meowth | Evoluciones: persian, perrserker
+ID: 1 | Pokemon: bulbasaur | Evoluciones: ivysaur, venusaur
+ID: 3 | Pokemon: squirtle | Evoluciones: wartortle, blastoise
+ID: 24 | Pokemon: mankey | Evoluciones: primeape, annihilape
+ID: 5 | Pokemon: weedle | Evoluciones: kakuna, beedrill
+ID: 2 | Pokemon: charmander | Evoluciones: charmeleon, charizard
+ID: 7 | Pokemon: rattata | Evoluciones: raticate
+ID: 4 | Pokemon: caterpie | Evoluciones: metapod, butterfree
+ID: 9 | Pokemon: ekans | Evoluciones: arbok
+ID: 6 | Pokemon: pidgey | Evoluciones: pidgeotto, pidgeot
+ID: 11 | Pokemon: sandshrew | Evoluciones: sandslash
+ID: 8 | Pokemon: spearow | Evoluciones: fearow
+ID: 13 | Pokemon: nidoran-m | Evoluciones: nidorino, nidoking
+ID: 10 | Pokemon: pichu | Evoluciones: pikachu, raichu
