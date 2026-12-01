@@ -79,7 +79,7 @@ La prueba se ejecutó el 30/11/2026 entre las 21:54 y las 21:59 (5 minutos) con 
 | APDEX (T = 500 ms, F = 1.5 s) | 0.960 |
 | Líneas escritas en `evoluciones_pokemon.txt` | 62 (0 con ERROR) |
 
-![Figura 1. Dashboard de JMeter: información de la prueba, APDEX y resumen de peticiones](imagenes/Apache%JMeter%Dashboard2.png)
+![Figura 1. Dashboard de JMeter: información de la prueba, APDEX y resumen de peticiones](imagenes/Apache%20JMeter%20Dashboard2.png)
 
 *Figura 1. Información de la prueba, APDEX (0.960) y resumen de peticiones (100 % PASS).*
 
